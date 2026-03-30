@@ -1,0 +1,46 @@
+scanner_styles = {
+    'scannerOverlay': {
+        'flex': 1,
+        'backgroundColor': 'rgba(0,0,0,0.6)',
+        'justifyContent': 'center',
+        'alignItems': 'center',
+    },
+    'scannerTopBar': {
+        'position': 'absolute',
+        'top': 50,
+        'left': 0,
+        'right': 0,
+        'flexDirection': 'row',
+        'justifyContent': 'space-between',
+        'paddingHorizontal': 20,
+        'zIndex': 10,
+    },
+    'scannerBackButton': {
+        'flexDirection': 'row',
+        'alignItems': 'center',
+        'backgroundColor': 'rgba(0,0,0,0.7)',
+        'paddingHorizontal': 15,
+        'paddingVertical': 10,
+        'borderRadius': 20,
+    },
+    'scannerBackText': {
+        'color': 'white',
+        'fontSize': 16,
+        'fontWeight': 'bold',
+        'marginLeft': 5,
+    },
+    'scannerManualButton': {
+        'flexDirection': 'row',
+        'alignItems': 'center',
+        'backgroundColor': 'rgba(33, 150, 243, 0.8)',
+        'paddingHorizontal': 15,
+        'paddingVertical': 10,
+        'borderRadius': 20,
+    },
+    'scannerManualText': {
+        'color': 'white',
+        'fontSize': 16,
+        'fontWeight': 'bold',
+        'marginLeft': 5,
+    },
+}
